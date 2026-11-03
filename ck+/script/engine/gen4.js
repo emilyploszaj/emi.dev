@@ -199,7 +199,7 @@ function getDamage(attacker, defender, move) {
 			power = 120;
 		}
 	} else if (move.name == "gyro-ball") {
-		power = parseInt(Math.min(150, 25 * getModifiedStatGen4(defender.poke, defender.stages, "spe") / getModifiedStatGen4(attacker.poke, attacker.stages, "spe")))
+		power = parseInt(Math.min(150, 25 * defender.getEffectiveStat("spe") / attacker.getEffectiveStat("spe")));
 	} else if (move.name == "water-spout") {
 		power = parseInt(150 * attacker.currentHp / attacker.getStat("hp"));
 	} else if (move.name == "weather-ball") {
