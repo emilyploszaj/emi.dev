@@ -27,19 +27,13 @@ function displayCalcPokemon(root, poke, opponent, right) {
 	root.getElementsByClassName("poke-icon")[0].innerHTML = '<img draggable="false" src="' + getPokeImage(poke, "large") + '">';
 	root.getElementsByClassName("poke-gender")[0].innerHTML = genderIcons[getGender(poke)];
 	if (right && root.getElementsByClassName("experience").length > 0) {
-		var exp = p.base_experience;
-		if (poke.transformStats) {
-			exp = pokemonByName.get("ditto").base_experience;
-		}
-		exp = parseInt(exp * 1.5); // Trainer
-		exp = parseInt(exp * poke.level);
-		exp = parseInt(exp / 7);
 		var inner = `<center><div>Experience Split</div>`;
 		for (var i = 2; i < 7; i++) {
-			inner += `<div class="meek">` + parseInt(exp / i) + " exp to " + i + " Pokemon</div>";
+			inner += `<div class="meek">` + getDroppedExperience(poke, i, true) + " exp to " + i + " Pokemon</div>";
 		}
+		inner += `<br><div class="meek">${getDroppedExperience(poke, 1, false)} exp from a wild</div>`;
 		inner += `</center>`
-		root.getElementsByClassName("experience")[0].innerHTML = `<span class="meek tooltip-container">(${exp} exp)<div class="tooltip">${inner}</div></span>`;
+		root.getElementsByClassName("experience")[0].innerHTML = `<span class="meek tooltip-container">(${getDroppedExperience(poke, 1, true)} exp)<div class="tooltip">${inner}</div></span>`;
 	}
 	var hp = 10;
 	if (opponent) {
@@ -194,6 +188,21 @@ function rangeDisplay(result, hp, crit, tooltip, power) {
 		<div class="calc-range-absolute">${result.min} - ${result.max}</div>
 		${tooltip}
 	</td>`;
+}
+
+function getDroppedExperience(poke, split, trainerBattle) {
+	var p = pokemonByName.get(poke.name);
+	var exp = p.base_experience;
+	if (poke.transformStats) {
+		exp = pokemonByName.get("ditto").base_experience;
+	}
+	exp = parseInt(exp * poke.level);
+	exp = parseInt(exp / 7);
+	exp = parseInt(exp / split);
+	if (trainerBattle) {
+		exp = parseInt(exp * 1.5);
+	}
+	return exp;
 }
 
 /**
