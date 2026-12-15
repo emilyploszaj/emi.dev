@@ -109508,7 +109508,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "harrassment",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "battle-effects": {
                 "format": "multi"
@@ -109565,7 +109572,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "damage-prio",
+                "harrassment",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "b2b": true,
             "battle-effects": {
@@ -109623,7 +109638,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "damage-prio",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "battle-effects": {
                 "format": "multi"
@@ -109680,7 +109703,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "b2b": true,
             "battle-effects": {
@@ -109738,7 +109767,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "check-hp",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "meta": "(Next to the sign)",
             "name": "galactic-puck",
@@ -109803,7 +109840,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "check-hp",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "meta": "(Bottom right corner)",
             "name": "galactic-trinculo",
@@ -109868,7 +109912,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "harrassment",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "meta": "(Above Trinculo)",
             "name": "galactic-mercury-2",
@@ -109945,7 +109996,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "damage-prio",
+                "harrassment",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "meta": "(Above the trees on the right)",
             "name": "galactic-venus-2",
@@ -110024,7 +110084,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-prio",
+                "damage-baton-pass",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "battle-effects": {
                 "format": "multi"
@@ -110081,7 +110149,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "b2b": true,
             "battle-effects": {
@@ -110139,7 +110214,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "tag-ai",
+                "check-hp",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "battle-effects": {
                 "format": "multi"
@@ -110204,7 +110287,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "b2b": true,
             "battle-effects": {
@@ -110262,7 +110353,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "harrassment",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "battle-effects": {
                 "format": "multi"
@@ -110333,7 +110432,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "harrassment",
+                "left-side"
+            ],
             "area": "eterna-forest",
             "b2b": true,
             "battle-effects": {
@@ -110404,7 +110511,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "route-205-north",
             "name": "fisherman-joseph",
             "split": "gardenia",
@@ -110482,7 +110594,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "weather",
+                "left-side"
+            ],
             "area": "route-205-north",
             "name": "fisherman-andrew",
             "split": "gardenia",
@@ -110560,7 +110678,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "route-205-north",
             "name": "fisherman-zachary",
             "split": "gardenia",
@@ -110638,7 +110761,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "eterna-gym",
             "battle-effects": {
                 "weather": "rain"
@@ -110720,7 +110849,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "eterna-gym",
             "battle-effects": {
                 "weather": "rain"
@@ -110802,7 +110937,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "eterna-gym",
             "battle-effects": {
                 "weather": "rain"
@@ -110884,7 +111025,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "eterna-gym",
             "battle-effects": {
                 "weather": "rain"
@@ -113050,7 +113197,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#1",
             "battle-effects": {
                 "weather": "fog"
@@ -113140,7 +113293,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#2",
             "name": "idol-catherine",
             "split": "fantina",
@@ -113232,7 +113390,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#2",
             "meta": "(RIGHT SIDE, Also Appears in Room 5)",
             "name": "clown-chance",
@@ -113296,7 +113460,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#2",
             "meta": "(Also Appears in Room 5)",
             "name": "artist-allen",
@@ -113374,7 +113544,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#2",
             "meta": "(Also Appears in Room 5)",
             "name": "idol-amber",
@@ -113439,7 +113614,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#3",
             "meta": "(Also Appears in Room 6, Separate Fight)",
             "name": "leader-fantina-?",
@@ -113532,7 +113713,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#4",
             "battle-effects": {
                 "weather": "fog"
@@ -113599,7 +113786,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-prio",
+                "damage-baton-pass",
+                "check-hp",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#4",
             "battle-effects": {
                 "weather": "fog"
@@ -113667,7 +113862,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-baton-pass",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#4",
             "battle-effects": {
                 "weather": "fog"
@@ -113735,7 +113936,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#4",
             "battle-effects": {
                 "weather": "fog"
@@ -113803,7 +114010,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-baton-pass",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#4",
             "battle-effects": {
                 "weather": "fog"
@@ -113871,7 +114084,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#5",
             "battle-effects": {
                 "weather": "fog"
@@ -113939,7 +114157,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#5",
             "meta": "(Also Appears in Room 2)",
             "name": "clown-luigi",
@@ -114027,7 +114251,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "damage-baton-pass",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#6",
             "battle-effects": {
                 "weather": "fog"
@@ -114126,7 +114357,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#6",
             "battle-effects": {
                 "weather": "fog"
@@ -114208,7 +114444,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "check-hp",
+                "left-side"
+            ],
             "area": "hearthome-gym-room-#7",
             "name": "leader-fantina",
             "split": "fantina",
@@ -116485,7 +116728,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "status",
+                "tag-ai",
+                "harrassment"
+            ],
             "area": "veilstone-city",
             "battle-effects": {
                 "format": "multi"
@@ -116581,7 +116830,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "status",
+                "tag-ai",
+                "weather",
+                "harrassment"
+            ],
             "area": "veilstone-city",
             "battle-effects": {
                 "format": "multi"
@@ -116703,7 +116959,11 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "harrassment"
+            ],
             "area": "veilstone-gym",
             "name": "battle-girl-carly",
             "split": "maylene",
@@ -116781,7 +117041,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "risky",
+                "harrassment"
+            ],
             "area": "veilstone-gym",
             "name": "blackbelt-daniel",
             "split": "maylene",
@@ -116859,7 +117124,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "risky",
+                "harrassment"
+            ],
             "area": "veilstone-gym",
             "name": "roughneck-rafael",
             "split": "maylene",
@@ -116937,7 +117207,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "risky",
+                "harrassment"
+            ],
             "area": "veilstone-gym",
             "name": "battle-girl-jedrzejczyk",
             "split": "maylene",
@@ -117015,7 +117290,11 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "harrassment"
+            ],
             "area": "veilstone-gym",
             "name": "birdkeeper-kahlil",
             "split": "maylene",
@@ -117093,7 +117372,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "risky",
+                "harrassment"
+            ],
             "area": "veilstone-gym",
             "name": "roughneck-magnus",
             "split": "maylene",
@@ -117171,7 +117455,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "risky",
+                "harrassment"
+            ],
             "area": "veilstone-gym",
             "name": "leader-maylene",
             "split": "maylene",
@@ -118966,7 +119255,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "pastoria-city",
             "meta": "(OPTIONAL)",
             "name": "pkmn-breeder-frank",
@@ -119059,7 +119353,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "pastoria-city",
             "meta": "(Player picked Chimchar, outside of Pastoria Gym)",
             "name": "barry-4",
@@ -119200,7 +119499,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "pastoria-city",
             "meta": "(Player picked Piplup, outside of Pastoria Gym)",
             "name": "barry-4-2",
@@ -119341,7 +119645,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "pastoria-city",
             "meta": "(Player picked Turtwig, outside of Pastoria Gym)",
             "name": "barry-4-3",
@@ -119466,7 +119775,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "pastoria-city-gym",
             "battle-effects": {
                 "weather": "rain"
@@ -119562,7 +119876,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "check-hp",
+                "left-side"
+            ],
             "area": "pastoria-city-gym",
             "battle-effects": {
                 "weather": "rain"
@@ -119666,7 +119987,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "check-hp",
+                "left-side"
+            ],
             "area": "pastoria-city-gym",
             "battle-effects": {
                 "weather": "rain"
@@ -119762,7 +120090,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "pastoria-city-gym",
             "battle-effects": {
                 "weather": "rain"
@@ -119858,7 +120192,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "pastoria-city-gym",
             "battle-effects": {
                 "weather": "rain"
@@ -119954,7 +120293,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "pastoria-city-gym",
             "battle-effects": {
                 "weather": "rain"
@@ -120050,7 +120394,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "check-hp",
+                "left-side"
+            ],
             "area": "pastoria-city-gym",
             "battle-effects": {
                 "weather": "rain"
@@ -120146,7 +120496,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "pastoria-city-gym",
             "battle-effects": {
                 "weather": "rain"
@@ -121481,7 +121837,12 @@
             "ai-flags": [
                 "basic",
                 "eval-att",
-                "expert"
+                "expert",
+                "status",
+                "damage-prio",
+                "tag-ai",
+                "harrassment",
+                "left-side"
             ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
@@ -121579,7 +121940,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
                 "weather": "fog"
@@ -121675,7 +122042,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "check-hp",
+                "left-side"
+            ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
                 "weather": "fog"
@@ -121771,7 +122144,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-baton-pass",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
                 "format": "doubles",
@@ -121866,7 +122248,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "damage-baton-pass",
+                "check-hp",
+                "left-side"
+            ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
                 "weather": "fog"
@@ -121962,7 +122353,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "check-hp",
+                "left-side"
+            ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
                 "weather": "fog"
@@ -122058,7 +122456,18 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "damage-prio",
+                "damage-baton-pass",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
                 "format": "doubles",
@@ -122155,7 +122564,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "check-hp",
+                "left-side"
+            ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
                 "weather": "fog"
@@ -122251,7 +122667,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
                 "weather": "fog"
@@ -122347,7 +122769,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "check-hp",
+                "left-side"
+            ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
                 "weather": "fog"
@@ -122443,7 +122872,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "left-side"
+            ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
                 "weather": "fog"
@@ -122539,7 +122974,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
                 "format": "doubles",
@@ -122634,7 +123078,17 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "clamberclaw-cliffs",
             "battle-effects": {
                 "format": "doubles",
@@ -122771,7 +123225,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "check-hp",
+                "left-side"
+            ],
             "area": "celestic-town",
             "battle-effects": {
                 "format": "doubles"
@@ -122853,7 +123314,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "check-hp",
+                "left-side"
+            ],
             "area": "celestic-town",
             "battle-effects": {
                 "weather": "fog"
@@ -122989,7 +123456,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "oreburgh-gate-b1f",
             "battle-effects": {
                 "format": "doubles"
@@ -123076,7 +123548,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "left-side"
+            ],
             "area": "fuego-ironworks",
             "name": "worker-dillan",
             "split": "byron",
@@ -123154,7 +123633,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-baton-pass",
+                "left-side"
+            ],
             "area": "fuego-ironworks",
             "name": "worker-holden",
             "split": "byron",
@@ -123232,7 +123717,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "eval-att",
+                "expert",
+                "damage-prio",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "fuego-ironworks",
             "name": "worker-conrad",
             "split": "byron",
@@ -123310,7 +123802,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "canalave-city",
             "meta": "(Player picked Chimchar, on Canalave Bridge)",
             "name": "barry-5",
@@ -123403,7 +123900,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "canalave-city",
             "meta": "(Player picked Piplup, on Canalave Bridge)",
             "name": "barry-5-2",
@@ -123496,7 +123998,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "canalave-city",
             "meta": "(Player picked Turtwig, on Canalave Bridge)",
             "name": "barry-5-3",
@@ -123589,7 +124096,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-prio",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "iron-island",
             "meta": "(TAG PARTNER)",
             "name": "pkmn-trainer-riley",
@@ -123692,7 +124206,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "iron-island",
             "battle-effects": {
                 "format": "multi"
@@ -123760,7 +124283,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "iron-island",
             "b2b": true,
             "battle-effects": {
@@ -123829,7 +124358,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "iron-island",
             "battle-effects": {
                 "format": "multi"
@@ -123897,7 +124435,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "check-hp",
+                "left-side"
+            ],
             "area": "iron-island",
             "b2b": true,
             "battle-effects": {
@@ -123966,7 +124511,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "iron-island",
             "battle-effects": {
                 "format": "multi"
@@ -124034,7 +124587,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "iron-island",
             "b2b": true,
             "battle-effects": {
@@ -124103,7 +124662,17 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "iron-island",
             "battle-effects": {
                 "format": "multi"
@@ -124171,7 +124740,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "iron-island",
             "b2b": true,
             "battle-effects": {
@@ -124240,7 +124818,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "harrassment",
+                "left-side"
+            ],
             "area": "iron-island",
             "battle-effects": {
                 "format": "multi"
@@ -124332,7 +124918,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "weather",
+                "harrassment",
+                "left-side"
+            ],
             "area": "iron-island",
             "b2b": true,
             "battle-effects": {
@@ -124414,7 +125009,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-prio",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "iron-island",
             "battle-effects": {
                 "format": "multi"
@@ -124482,7 +125084,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "iron-island",
             "b2b": true,
             "battle-effects": {
@@ -124551,7 +125159,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "iron-island",
             "battle-effects": {
                 "format": "multi"
@@ -124627,7 +125244,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "iron-island",
             "b2b": true,
             "battle-effects": {
@@ -124696,7 +125322,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "iron-island",
             "battle-effects": {
                 "format": "multi",
@@ -124765,7 +125398,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "iron-island",
             "b2b": true,
             "battle-effects": {
@@ -124866,7 +125506,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "canalave-city-gym",
             "name": "sailor-cesar",
             "split": "byron",
@@ -124944,7 +125589,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "check-hp",
+                "left-side"
+            ],
             "area": "canalave-city-gym",
             "name": "scientist-bill",
             "split": "byron",
@@ -125022,7 +125674,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "canalave-city-gym",
             "name": "idol-skylar",
             "split": "byron",
@@ -125130,7 +125788,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "canalave-city-gym",
             "name": "hiker-david",
             "split": "byron",
@@ -125208,7 +125871,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "canalave-city-gym",
             "name": "leader-byron",
             "split": "byron",
@@ -127746,7 +128414,8 @@
                 "basic",
                 "eval-att",
                 "expert",
-                "status"
+                "status",
+                "left-side"
             ],
             "area": "route-216",
             "battle-effects": {
@@ -127815,7 +128484,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "route-216",
             "battle-effects": {
                 "weather": "hail"
@@ -127883,7 +128558,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "route-216",
             "battle-effects": {
                 "weather": "hail"
@@ -127951,7 +128631,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "left-side"
+            ],
             "area": "route-216",
             "battle-effects": {
                 "weather": "hail"
@@ -128019,7 +128706,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "route-216",
             "battle-effects": {
                 "weather": "hail"
@@ -128101,7 +128793,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "route-216",
             "battle-effects": {
                 "weather": "hail"
@@ -128169,7 +128866,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "route-216",
             "battle-effects": {
                 "weather": "hail"
@@ -128223,7 +128925,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "route-216",
             "battle-effects": {
                 "weather": "hail"
@@ -128291,7 +128998,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "route-216",
             "battle-effects": {
                 "weather": "hail"
@@ -128359,7 +129071,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "route-217",
             "battle-effects": {
                 "weather": "hail"
@@ -128455,7 +129173,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "route-217",
             "battle-effects": {
                 "weather": "hail"
@@ -128551,7 +129277,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-prio",
+                "left-side"
+            ],
             "area": "route-217",
             "battle-effects": {
                 "weather": "hail"
@@ -128647,7 +129379,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-prio",
+                "left-side"
+            ],
             "area": "route-217",
             "battle-effects": {
                 "weather": "hail"
@@ -128743,7 +129481,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "route-217",
             "battle-effects": {
                 "weather": "hail"
@@ -128839,7 +129582,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "route-217",
             "battle-effects": {
                 "weather": "hail"
@@ -128932,7 +129680,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "harrassment",
+                "left-side"
+            ],
             "area": "route-217",
             "battle-effects": {
                 "weather": "hail"
@@ -128958,7 +129712,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "left-side"
+            ],
             "area": "route-217",
             "battle-effects": {
                 "weather": "hail"
@@ -129054,7 +129814,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "snowpoint-gym",
             "battle-effects": {
                 "weather": "hail"
@@ -129168,7 +129934,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "snowpoint-gym",
             "battle-effects": {
                 "weather": "hail"
@@ -129274,7 +130046,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "check-hp",
+                "left-side"
+            ],
             "area": "snowpoint-gym",
             "battle-effects": {
                 "weather": "hail"
@@ -129356,7 +130134,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "check-hp",
+                "left-side"
+            ],
             "area": "snowpoint-gym",
             "battle-effects": {
                 "weather": "hail"
@@ -129462,7 +130247,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "damage-prio",
+                "left-side"
+            ],
             "area": "snowpoint-gym",
             "battle-effects": {
                 "weather": "hail"
@@ -129552,7 +130344,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "snowpoint-gym",
             "battle-effects": {
                 "weather": "hail"
@@ -129642,7 +130440,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "snowpoint-gym",
             "battle-effects": {
                 "weather": "hail"
@@ -133447,7 +134251,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "harrassment",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "battle-effects": {
                 "format": "multi"
@@ -133509,7 +134320,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "b2b": true,
             "battle-effects": {
@@ -133564,7 +134383,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "battle-effects": {
                 "format": "multi"
@@ -133618,7 +134444,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "b2b": true,
             "battle-effects": {
@@ -133673,7 +134504,19 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "damage-baton-pass",
+                "tag-ai",
+                "check-hp",
+                "weather",
+                "harrassment",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "battle-effects": {
                 "format": "doubles"
@@ -133809,7 +134652,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-prio",
+                "harrassment",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "battle-effects": {
                 "format": "multi"
@@ -133871,7 +134721,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "b2b": true,
             "battle-effects": {
@@ -133942,7 +134800,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "damage-baton-pass",
+                "weather",
+                "harrassment",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "meta": "(PERMANENT TRICK ROOM)",
             "name": "galactic-squad-perdita",
@@ -134083,7 +134950,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "battle-effects": {
                 "format": "multi"
@@ -134183,7 +135058,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "b2b": true,
             "battle-effects": {
@@ -134240,7 +135121,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "battle-effects": {
                 "format": "multi"
@@ -134318,7 +135204,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "check-hp",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "b2b": true,
             "battle-effects": {
@@ -134381,7 +135274,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "battle-effects": {
                 "format": "doubles"
@@ -134501,7 +135403,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "meta": "(OPTIONAL) (PERMANENT TRICK ROOM)",
             "name": "galactic-squad-belinda",
@@ -134642,7 +135552,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "battle-effects": {
                 "weather": "rain"
@@ -134696,7 +135611,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "battle-effects": {
                 "weather": "rain"
@@ -134750,7 +135670,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "meta": "(PERMANENT TRICK ROOM)",
             "name": "galactic-janus*",
@@ -134883,7 +135809,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-prio",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "battle-effects": {
                 "format": "multi"
@@ -134937,7 +135869,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "status",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "b2b": true,
             "battle-effects": {
@@ -135008,7 +135945,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "check-hp",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "meta": "(PERMANENT TRICK ROOM)",
             "name": "scientist-stephano",
@@ -135133,7 +136077,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "left-side"
+            ],
             "area": "veilstone-warehouse",
             "meta": "(PERMANENT TRICK ROOM)",
             "name": "galactic-prospero-2",
@@ -135258,7 +136209,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "meta": "(Right Door, OPTIONAL) (PERMANENT TRICK ROOM)",
             "name": "galactic-alborix",
@@ -135323,7 +136281,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "meta": "(Right Door, OPTIONAL) (PERMANENT TRICK ROOM)",
             "name": "galactic-skymir",
@@ -135374,7 +136341,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "meta": "(Right Door, OPTIONAL) (PERMANENT TRICK ROOM)",
             "name": "galactic-loge",
@@ -135425,7 +136398,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "battle-effects": {
                 "format": "multi"
@@ -135503,7 +136482,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "b2b": true,
             "battle-effects": {
@@ -135558,7 +136542,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "battle-effects": {
                 "format": "multi"
@@ -135620,7 +136609,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "b2b": true,
             "battle-effects": {
@@ -135683,7 +136677,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "meta": "(PERMANENT TRICK ROOM)",
             "name": "galactic-titan-2",
@@ -135784,7 +136783,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "battle-effects": {
                 "format": "multi"
@@ -135838,7 +136843,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "harrassment",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "b2b": true,
             "battle-effects": {
@@ -135893,7 +136904,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "battle-effects": {
                 "format": "multi"
@@ -135947,7 +136963,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "b2b": true,
             "battle-effects": {
@@ -136002,7 +137025,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "battle-effects": {
                 "format": "multi"
@@ -136056,7 +137084,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "b2b": true,
             "battle-effects": {
@@ -136119,7 +137153,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "meta": "(To the right, Path 1)* (PERMANENT TRICK ROOM)",
             "name": "galactic-kari",
@@ -136228,7 +137268,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "check-hp",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "battle-effects": {
                 "format": "multi"
@@ -136282,7 +137328,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "b2b": true,
             "battle-effects": {
@@ -136337,7 +137388,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "check-hp",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "battle-effects": {
                 "format": "multi"
@@ -136399,7 +137457,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "b2b": true,
             "battle-effects": {
@@ -136454,7 +137519,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "meta": "(OPTIONAL, Path 2) (PERMANENT TRICK ROOM)",
             "name": "galactic-atlas-2",
@@ -136533,7 +137603,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "meta": "(Path 2) (PERMANENT TRICK ROOM)",
             "name": "galactic-rhea-2",
@@ -136626,7 +137702,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "meta": "(PERMANENT TRICK ROOM)",
             "name": "galactic-uranus-3",
@@ -136759,7 +137840,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "meta": "(Trick Room) (PERMANENT TRICK ROOM)",
             "name": "cyrus-2",
@@ -136876,7 +137963,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "meta": "(PERMANENT TRICK ROOM)",
             "name": "galactic-io-4",
@@ -136993,7 +138085,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "galactic-hq",
             "meta": "(PERMANENT TRICK ROOM)",
             "name": "commander-saturn-2",
@@ -137134,7 +138233,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "mount-coronet-room-1",
             "battle-effects": {
                 "format": "multi"
@@ -137188,7 +138295,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "check-hp",
+                "left-side"
+            ],
             "area": "mount-coronet-room-1",
             "b2b": true,
             "battle-effects": {
@@ -137243,7 +138358,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "mount-coronet-room-1",
             "battle-effects": {
                 "format": "doubles"
@@ -137352,7 +138476,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "mount-coronet-room-1",
             "battle-effects": {
                 "format": "doubles"
@@ -137448,7 +138580,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "weather",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "battle-effects": {
                 "format": "multi",
@@ -137527,7 +138666,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "b2b": true,
             "battle-effects": {
@@ -137583,7 +138730,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "battle-effects": {
                 "weather": "hail"
@@ -137679,7 +138831,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "damage-prio",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "battle-effects": {
                 "weather": "hail"
@@ -137788,7 +138947,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "battle-effects": {
                 "format": "doubles",
@@ -137885,7 +139051,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "battle-effects": {
                 "weather": "hail"
@@ -137981,7 +139153,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "battle-effects": {
                 "format": "multi",
@@ -138036,7 +139217,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "damage-prio",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "b2b": true,
             "battle-effects": {
@@ -138092,7 +139282,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "battle-effects": {
                 "weather": "hail"
@@ -138188,7 +139385,19 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "expert",
+                "status",
+                "risky",
+                "damage-prio",
+                "damage-baton-pass",
+                "tag-ai",
+                "check-hp",
+                "weather",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "battle-effects": {
                 "weather": "hail"
@@ -138258,7 +139467,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "battle-effects": {
                 "weather": "hail"
@@ -138402,7 +139620,17 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "battle-effects": {
                 "format": "multi",
@@ -138499,7 +139727,17 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-1",
             "b2b": true,
             "battle-effects": {
@@ -138597,7 +139835,11 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "expert",
+                "risky",
+                "left-side"
+            ],
             "area": "coronet-highlands-room-1",
             "battle-effects": {
                 "weather": "fog"
@@ -138690,7 +139932,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "expert",
+                "risky",
+                "left-side"
+            ],
             "area": "coronet-highlands-room-1",
             "battle-effects": {
                 "weather": "fog"
@@ -138812,7 +140059,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "check-hp",
+                "left-side"
+            ],
             "area": "coronet-highlands-room-1",
             "battle-effects": {
                 "weather": "fog"
@@ -138908,7 +140163,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-prio",
+                "tag-ai",
+                "check-hp",
+                "left-side"
+            ],
             "area": "coronet-highlands-room-1",
             "battle-effects": {
                 "weather": "fog"
@@ -139052,7 +140315,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-room-1",
             "battle-effects": {
                 "format": "multi",
@@ -139157,7 +140428,17 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "damage-baton-pass",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-room-1",
             "b2b": true,
             "battle-effects": {
@@ -139303,7 +140584,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "check-hp",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-2",
             "battle-effects": {
                 "weather": "hail"
@@ -139399,7 +140688,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "risky",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-2",
             "battle-effects": {
                 "weather": "hail"
@@ -139527,7 +140821,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-2",
             "battle-effects": {
                 "weather": "hail"
@@ -139655,7 +140955,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-2",
             "battle-effects": {
                 "format": "doubles",
@@ -139752,7 +141058,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "check-hp",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-2",
             "battle-effects": {
                 "weather": "hail"
@@ -139848,7 +141160,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "check-hp",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-2",
             "battle-effects": {
                 "weather": "hail"
@@ -139941,7 +141260,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-2",
             "battle-effects": {
                 "format": "multi",
@@ -139996,7 +141324,17 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "tag-ai",
+                "check-hp",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-outside-2",
             "b2b": true,
             "battle-effects": {
@@ -140052,7 +141390,16 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "tag-ai",
+                "weather",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-room-2",
             "battle-effects": {
                 "format": "multi"
@@ -140106,7 +141453,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "damage-prio",
+                "left-side"
+            ],
             "area": "coronet-highlands-room-2",
             "b2b": true,
             "battle-effects": {
@@ -140161,7 +141515,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "damage-baton-pass",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "coronet-highlands-room-3",
             "battle-effects": {
                 "weather": "rain"
@@ -140257,7 +141619,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "coronet-highlands-room-3",
             "battle-effects": {
                 "format": "multi",
@@ -140354,7 +141722,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "coronet-highlands-room-3",
             "b2b": true,
             "battle-effects": {
@@ -140452,7 +141827,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "spear-pillar",
             "name": "tag-partner-mira",
             "split": "galactic",
@@ -140544,7 +141924,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "spear-pillar",
             "meta": "(MUTLI BATTLE with Galactic Venus)",
             "name": "galactic-mercury-5",
@@ -140609,7 +141996,14 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-prio",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "spear-pillar",
             "battle-effects": {
                 "format": "multi"
@@ -140677,7 +142071,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "spear-pillar",
             "meta": "(TAG PARTNER, if Player chose Chimchar)",
             "name": "barry-tag",
@@ -140802,7 +142202,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "spear-pillar",
             "meta": "(TAG PARTNER if Player chose Piplup)",
             "name": "barry-tag-2",
@@ -140935,7 +142341,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "spear-pillar",
             "meta": "(TAG PARTNER, if Player chose Turtwig)",
             "name": "barry-tag-3",
@@ -141076,7 +142488,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "damage-prio",
+                "damage-baton-pass",
+                "tag-ai",
+                "left-side"
+            ],
             "area": "spear-pillar",
             "b2b": true,
             "battle-effects": {
@@ -141173,7 +142593,13 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "left-side"
+            ],
             "area": "spear-pillar",
             "battle-effects": {
                 "format": "multi"
@@ -141269,7 +142695,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "risky",
+                "tag-ai",
+                "harrassment",
+                "left-side"
+            ],
             "area": "distortion-world",
             "battle-effects": {
                 "format": "doubles"
@@ -141397,7 +142831,20 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "damage-prio",
+                "damage-baton-pass",
+                "tag-ai",
+                "check-hp",
+                "weather",
+                "harrassment",
+                "left-side"
+            ],
             "area": "distortion-world",
             "meta": "(SHADOW TAG)*",
             "name": "cyrus-4",
@@ -143955,7 +145402,8 @@
             "ai-flags": [
                 "basic",
                 "eval-att",
-                "expert"
+                "expert",
+                "left-side"
             ],
             "area": "victory-road",
             "name": "elite-four-flint",
@@ -144080,7 +145528,15 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "status",
+                "risky",
+                "damage-baton-pass",
+                "left-side"
+            ],
             "area": "victory-road",
             "name": "elite-four-lucian",
             "split": "elite-four",
@@ -144204,7 +145660,12 @@
             ]
         },
         {
-            "ai-flags": [],
+            "ai-flags": [
+                "basic",
+                "eval-att",
+                "expert",
+                "left-side"
+            ],
             "area": "victory-road",
             "meta": "(Permanent Gravity)",
             "name": "champion-cynthia",
