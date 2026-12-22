@@ -217,3 +217,11 @@ tr:nth-child(2n), thead tr {
 	text-decoration-thickness: 2px;
 	cursor: help;
 }
+
+.cw {
+	display: none;
+}
+
+#cw:target ~ * .cw, #cw:target ~ .cw {
+	display: initial;
+}

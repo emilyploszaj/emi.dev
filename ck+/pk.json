@@ -449,7 +449,7 @@
                     },
                     "modifiers": {
                         "burn-attack-multiplier": "=1",
-                        "power": "+50%"
+                        "attack-boost": "+50%"
                     },
                     "order": 10
                 }

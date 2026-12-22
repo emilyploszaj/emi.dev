@@ -35,7 +35,9 @@ class Engine {
 		var p = pokemonByName.get(poke.name);
 		var v = p.stats[stat];
 		v += poke.dvs?.[stat] ?? MAX_DV;
-		v = parseInt((v * 2 * poke.level) / 100);
+		v = parseInt(v * 2);
+		v = parseInt(v * poke.level);
+		v = parseInt(v / 100);
 	
 		if (stat == "hp") {
 			return v + poke.level + 10;

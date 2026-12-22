@@ -32,9 +32,11 @@ class Lookup {
 }
 
 var MAX_DV = 31;
+var MAX_EV = 255;
 
 var data;
 var game = {};
+var engineFlags = [];
 var typeColors = new Map([
 	["normal", "#a8a878"],
 	["fire", "#f08030"],
@@ -250,10 +252,12 @@ function selectGame(gameId) {
 	game.id = gameId;
 	if (gameId == "ck+") {
 		MAX_DV = 15;
+		MAX_EV = 65535;
 		fetchData("data.json");
 		fetchFights("fights.json");
 	} else if (gameId == "ck+xp") {
 		MAX_DV = 15;
+		MAX_EV = 65535;
 		fetchData("ck+xp.json");
 	} else if (gameId == "pk") {
 		MAX_DV = 31;
@@ -284,13 +288,12 @@ function updateEngineFlags() {
 		flags.push("nature");
 		document.body.classList.add("gen-3");
 	}
+	engineFlags = flags;
 	setEngineDisplayFlags(flags);
-	document.getElementById("edit-hp-dv").max = `${MAX_DV}`;
-	document.getElementById("edit-atk-dv").max = `${MAX_DV}`;
-	document.getElementById("edit-def-dv").max = `${MAX_DV}`;
-	document.getElementById("edit-spa-dv").max = `${MAX_DV}`;
-	document.getElementById("edit-spd-dv").max = `${MAX_DV}`;
-	document.getElementById("edit-spe-dv").max = `${MAX_DV}`;
+	for (stat of STATS) {
+		document.getElementById(`edit-${stat}-dv`).max = `${MAX_DV}`;
+		document.getElementById(`edit-${stat}-ev`).max = `${MAX_EV}`;
+	}
 }
 
 function fetchData(file) {

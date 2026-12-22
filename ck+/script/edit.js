@@ -70,6 +70,7 @@ function initEdit(poke) {
 	}
 	for (const stat of STATS) {
 		document.getElementById("edit-" + stat + "-dv").value = poke?.dvs?.[stat] ?? MAX_DV;
+		document.getElementById("edit-" + stat + "-ev").value = poke?.evs?.[stat] ?? 0;
 	}
 	var nature = CalcNature.of(poke.nature);
 	updateEditNature(nature);
@@ -169,7 +170,7 @@ function updateEdits() {
 	validate("edit-move-4", v => v == "" || movesByName.has(v));
 	for (const stat of STATS) {
 		validate("edit-" + stat + "-dv", v => v >= 0 && v <= MAX_DV);
-		validate("edit-" + stat + "-ev", v => v >= 0 && v < 256);
+		validate("edit-" + stat + "-ev", v => v >= 0 && v <= MAX_EV);
 	}
 	var poke = getEditedPoke();
 	var bp = BattlePoke.of(editingType != "enemy", poke, getEmptyStages());
@@ -181,7 +182,7 @@ function updateEdits() {
 }
 
 function getEditedPoke() {
-	return {
+	var mon = {
 		name: document.getElementById("edit-name").getAttribute("last-valid"),
 		item: document.getElementById("edit-item").getAttribute("last-valid"),
 		ability: document.getElementById("edit-ability").getAttribute("last-valid"),
@@ -202,6 +203,17 @@ function getEditedPoke() {
 			spe: parseInt(document.getElementById("edit-spe-dv").getAttribute("last-valid"))
 		}
 	};
+	if (engineFlags.contains("evs")) {
+		mon.evs = {
+			hp: parseInt(document.getElementById("edit-hp-ev").getAttribute("last-valid")),
+			atk: parseInt(document.getElementById("edit-atk-ev").getAttribute("last-valid")),
+			def: parseInt(document.getElementById("edit-def-ev").getAttribute("last-valid")),
+			spa: parseInt(document.getElementById("edit-spa-ev").getAttribute("last-valid")),
+			spd: parseInt(document.getElementById("edit-spd-ev").getAttribute("last-valid")),
+			spe: parseInt(document.getElementById("edit-spe-ev").getAttribute("last-valid"))
+		}
+	}
+	return mon;
 }
 
 function calcFromBox(i) {

@@ -77,13 +77,18 @@
 
 	--overlay-attack-border: var(--gender-unknown);
 	--overlay-defend-border: #5e3131;
+
+	--font-size-small: 16px;
+	--font-size-moderate: 20px;
+	--font-size-normal: 24px;
+	--font-size-large: 26px;
 }
 
 html {
 	background-color: var(--background);
 	color: var(--text);
 	font-family: "Ubuntu Mono";
-	font-size: 24px;
+	font-size: var(--font-size-normal);
 	height: 100%;
 }
 
@@ -122,7 +127,7 @@ img {
 button, select, .fake-file-upload {
 	padding: 2px;
 	font-family: "Ubuntu Mono";
-	font-size: 16px;
+	font-size: var(--font-size-small);
 	color: var(--text);
 	background-color: var(--box-background);
 	border-width: 2px;
@@ -147,7 +152,7 @@ button:disabled {
 
 h6, .h6 {
 	font-weight: bold;
-	font-size: 26px;
+	font-size: var(--font-size-large);
 	margin: 8px 0px;
 }
 
@@ -158,7 +163,7 @@ h6, .h6 {
 
 .tab-button {
 	display: inline-block;
-	font-size: 26px;
+	font-size: var(--font-size-large);
 	padding: 6px;
 	background-color: var(--box-background);
 	border-color: var(--border-color);
@@ -207,7 +212,7 @@ h6, .h6 {
 }
 
 #top-bar button {
-	font-size: 24px;
+	font-size: var(--font-size-normal);
 }
 
 #drag-container {
@@ -289,7 +294,7 @@ h6, .h6 {
 
 #history button {
 	display: block;
-	font-size: 16px;
+	font-size: var(--font-size-small);
 	margin-bottom: 4px;
 }
 
@@ -299,7 +304,7 @@ img {
 
 input, textarea {
 	font-family: "Ubuntu Mono";
-	font-size: 20px;
+	font-size: var(--font-size-moderate);
 	color: var(--text);
 	background-color: var(--box-background);
 	border-width: 2px;
@@ -377,7 +382,7 @@ input:checked + .fake-checkbox {
 }
 
 .has-priority {
-	font-size: 24px;
+	font-size: var(--font-size-normal);
 	vertical-align: top;
 }
 
@@ -421,7 +426,7 @@ input:checked + .fake-checkbox {
 }
 
 .poke-gender {
-	font-size: 16px;
+	font-size: var(--font-size-small);
 }
 
 #search-container {
@@ -445,7 +450,7 @@ input:checked + .fake-checkbox {
 #search-box {
 	width: 100%;
 	height: 40px;
-	font-size: 24px;
+	font-size: var(--font-size-normal);
 	color: var(--text);
 	background-color: var(--box-background);
 }
@@ -816,11 +821,11 @@ input:checked + .fake-checkbox {
 }
 
 .rolls h1 {
-	font-size: 24px;
+	font-size: var(--font-size-normal);
 }
 
 .rolls p {
-	font-size: 16px;
+	font-size: var(--font-size-small);
 	margin-bottom: 4px;
 	margin-top: 0px;
 }
@@ -879,7 +884,7 @@ input:checked + .fake-checkbox {
 	display: block;
 	padding: 4px;
 	background-color: var(--box-background);
-	font-size: 20px;
+	font-size: var(--font-size-moderate);
 }
 
 .tiny-poke-header {
@@ -941,7 +946,7 @@ input:checked + .fake-checkbox {
 }
 
 .tiny-poke-dvs {
-	font-size: 20px;
+	font-size: var(--font-size-moderate);
 }
 
 #player, #opponent {
@@ -1050,14 +1055,14 @@ input:checked + .fake-checkbox {
 
 .calc-range-percent {
 	text-align: center;
-	font-size: 20px;
+	font-size: var(--font-size-moderate);
 	overflow: hidden;
 	white-space: nowrap;
 }
 
 .calc-range-absolute {
 	text-align: center;
-	font-size: 16px;
+	font-size: var(--font-size-small);
 	overflow: hidden;
 	white-space: nowrap;
 }
@@ -1123,27 +1128,27 @@ input:checked + .fake-checkbox {
 
 .rolls td {
 	padding: 0px 6px;
-	font-size: 16px;
+	font-size: var(--font-size-small);
 }
 
 .rolls-list td {
-	font-size: 16px;
+	font-size: var(--font-size-small);
 	min-width: 20px;
 	text-align: center;
 }
 
 .rolls .move-calc {
 	text-align: center;
-	font-size: 20px;
+	font-size: var(--font-size-moderate);
 }
 
 rt {
-	font-size: 16px;
+	font-size: var(--font-size-small);
 	border-width: 3px;
 }
 
 .hotkey-hint {
-	font-size: 16px;
+	font-size: var(--font-size-small);
 	color: var(--dim-text);
 	padding: 8px;
 	cursor: help;
@@ -1201,7 +1206,7 @@ rt {
 
 #residual-damage td:nth-child(2) {
 	max-width: 260px;
-	font-size: 20px;
+	font-size: var(--font-size-moderate);
 }
 
 #residual-damage .rolls table {
@@ -1209,7 +1214,7 @@ rt {
 }
 
 #residual-damage .rolls td {
-	font-size: 20px;
+	font-size: var(--font-size-moderate);
 }
 
 #edit {
@@ -1517,7 +1522,7 @@ rt {
 	display: inline;
 	width: 200px;
 	height: 29px;
-	font-size: 20px;
+	font-size: var(--font-size-moderate);
 	color: var(--text);
 	background-color: var(--box-background);
 	border-width: 2px;
@@ -1545,7 +1550,7 @@ rt {
 	border-color: var(--border-color);
 	border-width: 2px;
 	border-style: solid;
-	font-size: 20px;
+	font-size: var(--font-size-moderate);
 }
 
 #option-search {
@@ -1577,7 +1582,7 @@ rt {
 
 .suggestion-level {
 	color: var(--dim-text);
-	font-size: 16px;
+	font-size: var(--font-size-small);
 	float: right;
 }
 
@@ -1622,7 +1627,7 @@ rt {
 }
 
 .targets {
-	font-size: 24px;
+	font-size: var(--font-size-normal);
 	font-weight: bold;
 	width: 280px;
 	text-shadow: 2px 2px black;
@@ -1691,7 +1696,7 @@ rt {
 }
 
 #tag-partner-meta, .trainer-meta {
-	font-size: 16px;
+	font-size: var(--font-size-small);
 	color: var(--dim-text);
 }
 
@@ -1728,7 +1733,7 @@ rt {
 }
 
 .meek {
-	font-size: 16px;
+	font-size: var(--font-size-small);
 	color: var(--dim-text);
 }
 
@@ -1746,7 +1751,7 @@ rt {
 }
 
 .status-display {
-	font-size: 20px;
+	font-size: var(--font-size-moderate);
 	padding-top: 4px;
 }
 
@@ -1791,7 +1796,7 @@ rt {
 }
 
 .learnset-note {
-	font-size: 16px;
+	font-size: var(--font-size-small);
 	color: var(--crit-text);
 	padding: 4px;
 	vertical-align: top;
@@ -1805,7 +1810,7 @@ rt {
 
 .tooltip {
 	color: var(--text);
-	font-size: 24px;
+	font-size: var(--font-size-normal);
 	font-weight: normal;
 	z-index: 100;
 	display: none;
@@ -1834,7 +1839,7 @@ rt {
 }
 
 .split-button {
-	font-size: 20px;
+	font-size: var(--font-size-moderate);
 	padding: 4px;
 	margin-right: 4px;
 }
@@ -1914,7 +1919,7 @@ rt {
 	height: 82px;
 	padding: 4px;
 	background-color: var(--box-background);
-	font-size: 16px;
+	font-size: var(--font-size-small);
 	border-radius: 8px;
 	display: flex;
 	align-items: center;
@@ -2063,4 +2068,8 @@ div[class^='micro-mon-overlay-'] {
 
 .micro-mon-overlay-defend .micro-calc-result .range-indicator {
 	border-color: var(--overlay-defend-border);
+}
+
+.engine-flag-evs .poke-edit-input {
+	width: 72px;
 }
