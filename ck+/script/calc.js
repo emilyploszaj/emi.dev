@@ -177,10 +177,14 @@ class CalcResult {
 
 	static joined(results) {
 		var rolls = [];
+		var min = 99999;
+		var max = 0;
 		for (const r of results) {
+			min = Math.min(r.min, min);
+			max = Math.max(r.max, max);
 			rolls.push(...r.rolls);
 		}
-		return this.of(rolls.sort((a, b) => a - b));
+		return new CalcResult(rolls.sort((a, b) => a - b), min, max);
 	}
 
 	modify(func) {
