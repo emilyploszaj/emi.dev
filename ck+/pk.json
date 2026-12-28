@@ -448,8 +448,8 @@
                         }
                     },
                     "modifiers": {
-                        "burn-attack-multiplier": "=1",
-                        "attack-boost": "+50%"
+                        "attack-boost": "+50%",
+                        "burn-attack-multiplier": "=1"
                     },
                     "order": 10
                 }
@@ -3138,7 +3138,7 @@
                             {
                                 "chance": 10,
                                 "level": 7,
-                                "pokemon": "geodude"
+                                "pokemon": "psyduck"
                             },
                             {
                                 "chance": 10,
@@ -10204,7 +10204,7 @@
                             {
                                 "chance": 10,
                                 "level": 49,
-                                "pokemon": "shellos"
+                                "pokemon": "quagsire"
                             },
                             {
                                 "chance": 10,
